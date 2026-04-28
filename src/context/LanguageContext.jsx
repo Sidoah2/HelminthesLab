@@ -9,7 +9,8 @@ export const translations = {
       diagnosis: "Diagnosis",
       analytics: "Analytics",
       comparison: "Comparison",
-      settings: "Settings"
+      settings: "Settings",
+      bibliography: "Bibliography"
     },
     hero: {
       badge: "SCIENTIFIC_PROTOTYPE",
@@ -55,7 +56,8 @@ export const translations = {
       diagnosis: "Diagnostic",
       analytics: "Analytique",
       comparison: "Comparaison",
-      settings: "Paramètres"
+      settings: "Paramètres",
+      bibliography: "Bibliographie"
     },
     hero: {
       badge: "PROTOTYPE_SCIENTIFIQUE",

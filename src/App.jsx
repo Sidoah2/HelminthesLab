@@ -12,6 +12,7 @@ import Analytics from './pages/Analytics';
 import Comparison from './pages/Comparison';
 import GeoMap from './pages/GeoMap';
 import Settings from './pages/Settings';
+import Bibliography from './pages/Bibliography';
 
 function App() {
   const isPhdEnabled = import.meta.env.VITE_ENABLE_PHD_FEATURES === 'true';
@@ -29,6 +30,7 @@ function App() {
               <Route path="/search" element={<Search />} />
               <Route path="/diagnosis" element={<Diagnosis />} />
               <Route path="/settings" element={<Settings />} />
+              <Route path="/bibliography" element={<Bibliography />} />
               
               {isPhdEnabled ? (
                 <>

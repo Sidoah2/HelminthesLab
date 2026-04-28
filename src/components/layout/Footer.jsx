@@ -27,6 +27,7 @@ const Footer = () => {
               <li><a href="#" className="hover:text-emerald-500 transition-colors uppercase">Taxonomic Index</a></li>
               <li><a href="#" className="hover:text-emerald-500 transition-colors uppercase">Diagnostic Protocols</a></li>
               <li><a href="#" className="hover:text-emerald-500 transition-colors uppercase">Lab Reference Sheets</a></li>
+              <li><a href="/bibliography" className="hover:text-emerald-500 transition-colors uppercase">Bibliography & Credits</a></li>
               <li><a href="#" className="hover:text-emerald-500 transition-colors uppercase">Research Nodes</a></li>
             </ul>
           </div>

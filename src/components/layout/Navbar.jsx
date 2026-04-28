@@ -45,6 +45,7 @@ const Navbar = () => {
       );
     }
 
+    baseLinks.push({ name: t('nav.bibliography'), path: '/bibliography' });
     baseLinks.push({ name: t('nav.settings'), path: '/settings' });
 
     return baseLinks;

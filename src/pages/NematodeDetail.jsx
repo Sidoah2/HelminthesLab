@@ -107,26 +107,26 @@ const NematodeDetail = () => {
     <div ref={containerRef} className="min-h-screen pt-28 sm:pt-40 pb-20 sm:pb-40 bg-black text-white selection:bg-emerald-500 selection:text-black">
       {/* Lightbox Overlay */}
       {selectedImage && (
-        <div 
+        <div
           ref={lightboxRef}
           className="fixed inset-0 z-[100] bg-black/95 backdrop-blur-xl flex items-center justify-center p-4 sm:p-10 cursor-zoom-out"
           onClick={closeLightbox}
         >
-          <button 
+          <button
             className="absolute top-8 right-8 text-white/40 hover:text-white transition-colors z-10"
             onClick={closeLightbox}
           >
             <X size={32} />
           </button>
-          
+
           <div className="absolute top-8 left-8 flex items-center gap-4 text-emerald-500 font-black uppercase tracking-[0.5em] text-[10px]">
             <Terminal size={14} className="animate-pulse" />
             MICROSCOPY_ZOOM // {selectedImage.type.toUpperCase()}
           </div>
 
           <div className="relative w-full h-full flex flex-col items-center justify-center gap-8 pointer-events-none">
-            <img 
-              src={selectedImage.src} 
+            <img
+              src={selectedImage.src}
               alt={selectedImage.label}
               className="lightbox-img max-w-full max-h-[80vh] object-contain border border-white/10 shadow-[0_0_100px_rgba(6,182,212,0.1)]"
             />
@@ -139,7 +139,7 @@ const NematodeDetail = () => {
               </p>
             </div>
           </div>
-          
+
           <div className="absolute bottom-8 left-1/2 -translate-x-1/2 text-[8px] font-black uppercase tracking-[1em] text-white/20">
             SCIENTIFIC_VISUAL_INTERFACE_v4
           </div>
@@ -192,11 +192,11 @@ const NematodeDetail = () => {
             <Layers size={18} />
             Visual_Atlas // {nematode.images?.length || 0} Assets
           </div>
-          
+
           <div ref={gridRef} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {nematode.images?.map((img, idx) => (
               <div key={idx} className="image-card group relative">
-                <div 
+                <div
                   className="glass-card p-2 border-white/5 bg-white/[0.01] relative overflow-hidden transition-all duration-500 hover:border-emerald-500/30 cursor-zoom-in"
                   onClick={() => setSelectedImage(img)}
                 >
@@ -210,7 +210,7 @@ const NematodeDetail = () => {
                       }}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
-                       <Maximize2 size={24} className="text-emerald-500 opacity-0 group-hover:opacity-100 scale-50 group-hover:scale-100 transition-all duration-500" />
+                      <Maximize2 size={24} className="text-emerald-500 opacity-0 group-hover:opacity-100 scale-50 group-hover:scale-100 transition-all duration-500" />
                     </div>
                   </div>
                   <div className="p-4 bg-black/40 backdrop-blur-md border-t border-white/5">
